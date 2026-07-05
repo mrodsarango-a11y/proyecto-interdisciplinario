@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PI - Sarango Contreras</title>
+  <style>
+    * { box-sizing: border-box; scroll-behavior: smooth; }
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #eef5fb; color: #17202a; line-height: 1.6; }
+    header { background: #0b2f5b; color: white; padding: 18px 8%; display: flex; align-items: center; justify-content: space-between; gap: 20px; position: sticky; top: 0; z-index: 10; border-bottom: 5px solid #f4c542; }
+    .logo-box { display: flex; align-items: center; gap: 15px; }
+    .logo-box img { width: 70px; height: 70px; object-fit: contain; background: white; padding: 6px; border-radius: 8px; }
+    .logo-box h1 { margin: 0; font-size: 1.4rem; }
+    nav a { color: white; text-decoration: none; margin-left: 12px; font-weight: bold; font-size: 0.9rem; }
+    nav a:hover { color: #f4c542; }
+    main { width: 86%; max-width: 1100px; margin: 30px auto; }
+    section { background: white; margin-bottom: 25px; padding: 28px; border-radius: 16px; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08); border-left: 8px solid #0b5fa5; }
+    h2 { color: #0b2f5b; margin-top: 0; border-bottom: 2px solid #d9e7f5; padding-bottom: 8px; }
+    .hero { background: linear-gradient(135deg, #ffffff, #dceeff); text-align: center; border-left: 8px solid #f4c542; }
+    .hero h2 { font-size: 2rem; border: none; }
+    .question { background: #f7fbff; border: 2px dashed #0b5fa5; padding: 16px; border-radius: 12px; font-size: 1.1rem; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 20px; }
+    .card { background: #f7fbff; border: 1px solid #c7daee; padding: 18px; border-radius: 12px; }
+    .card h3 { margin-top: 0; color: #0b5fa5; }
+    .science-image { margin-top: 25px; text-align: center; background: #eef6ff; padding: 20px; border-radius: 14px; }
+    .science-image img { max-width: 100%; height: auto; max-height: 350px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); margin-top: 10px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 15px; font-size: 0.95rem; }
+    th { background: #0b2f5b; color: white; padding: 12px; }
+    td { border: 1px solid #c7daee; padding: 12px; vertical-align: top; }
+    td a { color: #0b5fa5; font-weight: bold; }
+    .keyword { background: #fff7d6; border-left: 6px solid #f4c542; padding: 16px; border-radius: 10px; font-size: 1.05rem; }
+    button { background: #0b5fa5; color: white; border: none; padding: 12px 18px; border-radius: 10px; cursor: pointer; font-weight: bold; margin-top: 12px; }
+    button:hover { background: #073f70; }
+    #extra-info { display: none; margin-top: 15px; padding: 15px; background: #eaf4ff; border-radius: 10px; }
+    .reflection { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    footer { text-align: center; background: #0b2f5b; color: white; padding: 20px; margin-top: 35px; }
+    @media (max-width: 800px) { header { flex-direction: column; text-align: center; } nav a { display: inline-block; margin: 6px; } .grid, .reflection { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo-box">
+      <img src="logo-unein.png" alt="Logo de UNEIN del Pacífico">
+      <h1>PI - Sarango Contreras</h1>
+    </div>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#conexion">Física + Química</a>
+      <a href="#fuentes">Fuentes</a>
+      <a href="#concepto">Concepto</a>
+      <a href="#reflexion">Reflexión</a>
+    </nav>
+  </header>
+  <main>
+    <section id="inicio" class="hero">
+      <h2>La Termodinámica Molecular del Agua</h2>
+      <p><strong>Tema:</strong> La termodinámica y el comportamiento molecular en los cambios de estado del agua (fusión y vaporización).</p>
+      <div class="question">
+        <strong>Pregunta guía:</strong> ¿Cómo afecta la transferencia de energía térmica al movimiento de las moléculas de agua durante los cambios de estado de agregación?
+      </div>
+    </section>
+    <section id="conexion">
+      <h2>Conexión entre Física y Química</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Idea de Física</h3>
+          <p>Se aplican las leyes de la termodinámica para estudiar los conceptos de calor, temperatura y energía cinética promedio de las partículas. Asimismo, se analiza el calor latente de fusión y vaporización, donde ocurre una transición de fase a temperatura constante mediante la ecuación física de transferencia calórica Q = m · L.</p>
+        </div>
+        <div class="card">
+          <h3>Idea de Química</h3>
+          <p>Se analizarán los estados de agregación de la materia (sólido, líquido, gas) y cómo las fuerzas intermoleculares, específicamente los puentes de hidrógeno en las moléculas de H₂O, se debilitan o rompen por completo cuando se introduce energía térmica al sistema cambiando su estructura interna.</p>
+        </div>
+        <div class="card">
+          <h3>Conexión entre ambas materias</h3>
+          <p>La física se encarga de medir y modelar cuantitativamente la transferencia de energía en forma de calor y las leyes macroscópicas que rigen ese intercambio, mientras que la química explica el fenómeno desde una perspectiva micro y cualitativa, demostrando cómo esa misma energía altera las estructuras moleculares, las fuerzas intermoleculares y los enlaces químicos.</p>
+        </div>
+      </div>
+      <div class="science-image">
+        <h3>Imagen explicativa del fenómeno molecular</h3>
+        <img src="proceso.png" alt="Comportamiento y cambios de estado de las moléculas de agua frente al calor">
+      </div>
+    </section>
+    <section id="fuentes">
+      <h2>Fuentes consultadas</h2>
+      <table>
+        <thead>
+          <tr><th>Tema</th><th>Autor o institución</th><th>Fecha</th><th>Link académico</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Fundamentos de Química y Fuerzas Intermoleculares</td>
+            <td>Chang, R., & Goldsby, K. A. (McGraw-Hill)</td>
+            <td>2017</td>
+            <td><a href="https://chem.libretexts.org/" target="_blank">Ver fuente académica</a></td>
+          </tr>
+          <tr>
+            <td>Física para la ciencia y la tecnología (Termodinámica)</td>
+            <td>Tipler, P. A., & Mosca, G. (Reverté)</td>
+            <td>2010</td>
+            <td><a href="https://www.khanacademy.org/science/physics" target="_blank">Ver fuente académica</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+    <section id="concepto">
+      <h2>Palabra científica obligatoria</h2>
+      <div class="keyword">
+        <strong>Termodinámica:</strong> Es la rama de la física que estudia las interacciones macroscópicas entre el calor y otras formas de energía en un sistema. En nuestro proyecto, rige directamente cómo el suministro de calor altera la energía cinética promedio de las moléculas de H₂O, impulsando las transiciones de fase líquida, sólida y gaseosa.
+      </div>
+      <button onclick="mostrarExplicacion()">Mostrar explicación sencilla</button>
+      <div id="extra-info">
+        <p>En palabras sencillas: Cuando aplicas fuego o calor al agua, la termodinámica nos enseña que esa energía pasa a las partículas de agua. Esto hace que las moléculas comiencen a agitarse tan rápido que terminan rompiendo sus uniones y convirtiéndose en vapor de agua.</p>
+      </div>
+    </section>
+    <section id="reflexion">
+      <h2>Decisión personal y dificultad presentada</h2>
+      <div class="reflection">
+        <div class="card">
+          <h3>Decisión personal tomada</h3>
+          <p>Decidí enfocarme específicamente en el agua debido a que es un compuesto común cuyos tres estados físicos se observan en la vida cotidiana. Esto facilitará enormemente la creación de una interfaz lógica clara y simulaciones interactivas muy comprensibles durante las próximas semanas de desarrollo de software.</p>
+        </div>
+        <div class="card">
+          <h3>Dificultad o duda surgida</h3>
+          <p>Mi principal interrogante o dificultad técnica radica en cómo estructurar la lógica algorítmica matemática en el código de JavaScript para lograr que la velocidad de renderizado y la dispersión de los vectores moleculares aumenten de forma perfectamente proporcional conforme el usuario manipule el control de temperatura en la web.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>Proyecto Interdisciplinario de Programación, Física y Química | 2do BGU - Mateo Sarango</p>
+  </footer>
+  <script>
+    function mostrarExplicacion() {
+      const caja = document.getElementById("extra-info");
+      if (caja.style.display === "block") { caja.style.display = "none"; } else { caja.style.display = "block"; }
+    }
+  </script>
+</body>
+</html>
